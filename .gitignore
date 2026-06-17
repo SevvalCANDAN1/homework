@@ -2,8 +2,9 @@
 *.md
 *.txt
 
-# Allow requirements.txt
+# Allow requirements.txt and README.md
 !requirements.txt
+!README.md
 
 # Python virtual environment and cache
 venv/
