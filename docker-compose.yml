@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    container_name: fastapi_async_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - .:/workspace
+    # Environment variables
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: always

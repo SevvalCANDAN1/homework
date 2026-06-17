@@ -1,0 +1,24 @@
+# Ignore all markdown and text files as requested
+*.md
+*.txt
+
+# Allow requirements.txt
+!requirements.txt
+
+# Python virtual environment and cache
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Databases
+*.db
+*.sqlite
+
+# Caches & Temporary files
+pip_cache/
+temp/
+.DS_Store
